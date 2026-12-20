@@ -354,6 +354,7 @@ _Download, inspect, and transcribe audio and video._
 - [FFmpeg](https://github.com/FFmpeg/FFmpeg) 🆓 ★ 69.4k - Converts and processes audio and video; `ffprobe -of json` reports stream metadata.
 - [ImageMagick](https://github.com/ImageMagick/ImageMagick) 🆓 ★ 18.1k - Converts, resizes, and composites images in 200+ formats; `magick identify` and the `json:` format report image details.
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) 🆓 ★ 6.6k - Fast local neural text-to-speech that turns text arguments or stdin into WAV files.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) 🆓 ★ 56.2k - Local speech-to-text in C/C++; `--output-json` writes timestamped transcripts.
 - [yt-dlp](https://github.com/yt-dlp/yt-dlp) 🆓 ★ 215k - Downloads audio and video from thousands of sites; `-J` dumps metadata as JSON.
 
