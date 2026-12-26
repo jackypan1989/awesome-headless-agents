@@ -1,0 +1,36 @@
+name: Check list
+
+on:
+  pull_request:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays 06:00 UTC, after the star refresh
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      # A PR checks out as a merge commit, so HEAD^1 is the base branch.
+      # Only links the PR adds are looked up online.
+      - name: Check the entries this PR changes
+        if: github.event_name == 'pull_request'
+        run: |
+          git show HEAD^1:README.md > "$RUNNER_TEMP/base.md"
+          python3 scripts/check_list.py --online --base "$RUNNER_TEMP/base.md" README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Fails, and so notifies the maintainer, when a listed repository was
+      # archived, renamed, deleted, or has been inactive for 12 months.
+      - name: Check every entry
+        if: github.event_name != 'pull_request'
+        run: python3 scripts/check_list.py --online README.md
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

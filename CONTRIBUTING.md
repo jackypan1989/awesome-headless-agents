@@ -26,6 +26,13 @@ Confirm the tool passes the **headless test**:
 - Keep entries alphabetical within a section unless the section notes otherwise.
 - One tool per PR.
 
+CI checks the format, order, and duplicates on every PR, and looks up the repositories it adds. Run the same checks locally with:
+
+```sh
+python3 scripts/check_list.py  # format only, no network
+GITHUB_TOKEN=$(gh auth token) python3 scripts/check_list.py --online  # every repository too
+```
+
 ## Will be rejected
 
 - GUI-first tools with a thin CLI wrapper
