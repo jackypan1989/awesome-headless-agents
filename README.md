@@ -426,7 +426,6 @@ _Run agent-generated code where it can't damage the host._
 - [Agent Sandbox](https://github.com/kubernetes-sigs/agent-sandbox) 🆓 ★ 5k - Kubernetes controller for isolated, stateful sandbox pods for agent runtimes, with gVisor or Kata isolation.
 - [AIO Sandbox](https://github.com/agent-infra/sandbox) 🆓 🔌 ★ 6.5k - Browser, shell, file system, VS Code Server, and MCP in a single Docker container.
 - [Cloudflare Sandbox SDK](https://github.com/cloudflare/sandbox-sdk) 💲 ★ 1.2k - Isolated containers on Cloudflare's network, controlled from Workers.
-- [container-use](https://github.com/dagger/container-use) 🆓 🔌 ★ 4.1k - Gives each coding agent its own container and Git branch through an MCP server.
 - [E2B](https://github.com/e2b-dev/E2B) 🆓 💲 ★ 15.3k - Secure cloud sandboxes for running AI-generated code.
 - [Judge0](https://github.com/judge0/judge0) 🆓 💲 ★ 4.5k - Self-hostable code execution API for 60+ languages with JSON requests and results.
 - [microsandbox](https://github.com/superradcompany/microsandbox) 🆓 ★ 9.5k - Local-first microVM runtime for running untrusted code.
@@ -443,7 +442,7 @@ _Lower-level isolation that sandboxes like the ones above are built on._
 - [bubblewrap](https://github.com/containers/bubblewrap) 🆓 ★ 10k - Unprivileged Linux sandboxing tool used by Flatpak.
 - [Deno](https://github.com/denoland/deno) 🆓 ★ 109k - JavaScript and TypeScript runtime that denies file, network, and env access unless granted with `--allow-*` flags.
 - [Firecracker](https://github.com/firecracker-microvm/firecracker) 🆓 ★ 38.6k - Lightweight microVM monitor behind AWS Lambda and several agent sandboxes.
-- [gVisor](https://github.com/google/gvisor) 🆓 ★ 20.4k - User-space application kernel that isolates containers from the host.
+- [gVisor](https://github.com/gvisor/gvisor) 🆓 ★ 20.4k - User-space application kernel that isolates containers from the host.
 - [Kata Containers](https://github.com/kata-containers/kata-containers) 🆓 ★ 9.4k - OCI containers that each run in a lightweight VM with its own kernel.
 - [nsjail](https://github.com/google/nsjail) 🆓 ★ 4.2k - Process isolation with Linux namespaces, cgroups, rlimits, and seccomp-bpf filters.
 - [Podman](https://github.com/podman-container-tools/podman) 🆓 ★ 33.6k - Daemonless, rootless OCI containers; `--format json` on inspect and list commands.
