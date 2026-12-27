@@ -25,6 +25,7 @@ Confirm the tool passes the **headless test**:
 - Describe what it does **for an agent**, not marketing copy.
 - Keep entries alphabetical within a section unless the section notes otherwise.
 - One tool per PR.
+- After editing README.md, run `python3 scripts/build_json.py` to regenerate `tools.json`, and commit both.
 
 CI checks the format, order, and duplicates on every PR, and looks up the repositories it adds. Run the same checks locally with:
 

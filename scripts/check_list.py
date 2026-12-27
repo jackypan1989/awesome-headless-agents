@@ -58,6 +58,7 @@ def parse(text):
                     "name": re.match(r"- \[([^\]]+)\]", line).group(1),
                     "url": m.group("url"),
                     "tags": m.group("tags").split(),
+                    "stars": m.group("stars"),
                     "description": m.group("rest")[len(" - "):],
                 })
             else:
