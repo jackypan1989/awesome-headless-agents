@@ -23,6 +23,28 @@
       "stars": null
     },
     {
+      "name": "Linkup",
+      "url": "https://www.linkup.so",
+      "section": "Search APIs",
+      "subsection": null,
+      "description": "Web search API that returns ranked results, a sourced answer, or JSON matching a schema you supply.",
+      "open_source": false,
+      "paid": true,
+      "has_mcp_server": true,
+      "stars": null
+    },
+    {
+      "name": "Perplexity Search API",
+      "url": "https://docs.perplexity.ai/docs/search/quickstart",
+      "section": "Search APIs",
+      "subsection": null,
+      "description": "Ranked web results with titles, URLs, snippets, and dates from one POST request.",
+      "open_source": false,
+      "paid": true,
+      "has_mcp_server": true,
+      "stars": null
+    },
+    {
       "name": "SearXNG",
       "url": "https://github.com/searxng/searxng",
       "section": "Search APIs",
@@ -32,6 +54,17 @@
       "paid": false,
       "has_mcp_server": false,
       "stars": 40900
+    },
+    {
+      "name": "SerpApi",
+      "url": "https://serpapi.com",
+      "section": "Search APIs",
+      "subsection": null,
+      "description": "Returns results from Google, Bing, YouTube, and other search engines as structured JSON.",
+      "open_source": false,
+      "paid": true,
+      "has_mcp_server": true,
+      "stars": null
     },
     {
       "name": "Tavily",
@@ -837,6 +870,28 @@
       "stars": 10200
     },
     {
+      "name": "DVC",
+      "url": "https://github.com/treeverse/dvc",
+      "section": "Storage & Transfer",
+      "subsection": null,
+      "description": "Versions large files and datasets alongside Git and syncs them with S3, Azure, Google Cloud, or SSH; `dvc data status --json` reports changes.",
+      "open_source": true,
+      "paid": false,
+      "has_mcp_server": false,
+      "stars": null
+    },
+    {
+      "name": "Git LFS",
+      "url": "https://github.com/git-lfs/git-lfs",
+      "section": "Storage & Transfer",
+      "subsection": null,
+      "description": "Keeps large files outside Git history and fetches them on demand; `git lfs ls-files --json` lists what is tracked and downloaded.",
+      "open_source": true,
+      "paid": false,
+      "has_mcp_server": false,
+      "stars": null
+    },
+    {
       "name": "Kopia",
       "url": "https://github.com/kopia/kopia",
       "section": "Storage & Transfer",
@@ -1640,6 +1695,17 @@
       "stars": 18300
     },
     {
+      "name": "Gotify",
+      "url": "https://github.com/gotify/server",
+      "section": "Notifications",
+      "subsection": null,
+      "description": "Self-hosted push notification server; send with an HTTP POST and an app token, and get JSON responses and errors.",
+      "open_source": true,
+      "paid": false,
+      "has_mcp_server": false,
+      "stars": null
+    },
+    {
       "name": "Himalaya",
       "url": "https://github.com/pimalaya/himalaya",
       "section": "Notifications",
@@ -1660,6 +1726,28 @@
       "paid": true,
       "has_mcp_server": false,
       "stars": 36400
+    },
+    {
+      "name": "Resend CLI",
+      "url": "https://github.com/resend/resend-cli",
+      "section": "Notifications",
+      "subsection": null,
+      "description": "Sends and manages email through Resend; prints JSON when piped and authenticates with `RESEND_API_KEY`.",
+      "open_source": true,
+      "paid": true,
+      "has_mcp_server": true,
+      "stars": null
+    },
+    {
+      "name": "Twilio CLI",
+      "url": "https://github.com/twilio/twilio-cli",
+      "section": "Notifications",
+      "subsection": null,
+      "description": "Sends SMS and calls other Twilio APIs; `-o json` output and API key auth from environment variables.",
+      "open_source": true,
+      "paid": true,
+      "has_mcp_server": false,
+      "stars": null
     },
     {
       "name": "AWS MCP Servers",
