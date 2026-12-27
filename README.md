@@ -4,6 +4,8 @@
 
 Most "awesome agent" lists catalog the agents themselves. This one catalogs what agents **use**: the building blocks that are legible, composable, and reliable when nobody is watching.
 
+Agents can query the same list as JSON in [tools.json](tools.json); see [the example](#this-list--tools-for-a-task).
+
 ## Contents
 
 - [Inclusion Criteria](#inclusion-criteria)
@@ -48,6 +50,18 @@ Excluded: GUI-first apps with a thin CLI wrapper, the agents themselves (see [Re
 ## Toolchains
 
 Headless tools earn their place when they compose: each step reads text, writes structured output to stdout, and fails loudly. Run chains under `set -euo pipefail` so a failure anywhere stops the pipeline instead of handing the next tool empty input.
+
+### This list → tools for a task
+
+**Tools:** curl → jq
+
+```sh
+curl -sf https://raw.githubusercontent.com/jackypan1989/awesome-headless-agents/main/tools.json \
+  | jq -c '.tools[] | select(.open_source and (.description | test("pdf"; "i")))
+           | {name, section, url, description}'
+```
+
+Each tool also has `subsection`, `paid`, `has_mcp_server`, and `stars` (rounded, `null` when unknown). Standalone MCP servers are under the `MCP Servers` section.
 
 ### Search → read the top results
 

@@ -24,13 +24,16 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Regenerate tools.json
+        run: python3 scripts/build_json.py
+
       # main is protected by a ruleset that requires pull requests, so the
       # update goes through a PR on bot/update-stars and is squash-merged.
       - name: Open and merge a PR if changed
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet README.md; then
+          if git diff --quiet README.md tools.json; then
             echo "Star counts unchanged."
             exit 0
           fi

@@ -18,7 +18,7 @@ import urllib.request
 ENTRY = re.compile(
     r"^(?P<head>- \[[^\]]+\]\((?P<url>[^)]+)\))"
     r"(?P<tags>(?: (?!★)[^\s-][^\s]*)*?)"
-    r"(?: ★ [0-9.]+k?)?"
+    r"(?: ★ (?P<stars>[0-9.]+k?))?"
     r"(?P<rest> - .*)$"
 )
 GITHUB = re.compile(r"^https://github\.com/([^/]+/[^/#?]+)/?$")

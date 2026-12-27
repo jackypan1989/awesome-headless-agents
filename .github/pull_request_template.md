@@ -22,6 +22,7 @@ See [CONTRIBUTING.md](https://github.com/jackypan1989/awesome-headless-agents/bl
 - [ ] Description says what it does **for an agent**, not marketing copy
 - [ ] Alphabetical within its section
 - [ ] One tool in this PR
+- [ ] `tools.json` regenerated with `python3 scripts/build_json.py`
 - [ ] Not an agent itself, not GUI-first, not redundant with an existing entry
 
 ## How an agent uses it

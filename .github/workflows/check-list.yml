@@ -17,6 +17,9 @@ jobs:
         with:
           fetch-depth: 2
 
+      - name: Check that tools.json matches README.md
+        run: python3 scripts/build_json.py --check
+
       # A PR checks out as a merge commit, so HEAD^1 is the base branch.
       # Only links the PR adds are looked up online.
       - name: Check the entries this PR changes
