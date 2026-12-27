@@ -298,7 +298,10 @@ _Find sources. Hosted APIs that return ranked results as JSON._
 
 - [Brave Search API](https://brave.com/search/api/) 💲 🔌 - Independent web index via API.
 - [Exa](https://exa.ai) 💲 🔌 - Neural search API with content retrieval.
+- [Linkup](https://www.linkup.so) 💲 🔌 - Web search API that returns ranked results, a sourced answer, or JSON matching a schema you supply.
+- [Perplexity Search API](https://docs.perplexity.ai/docs/search/quickstart) 💲 🔌 - Ranked web results with titles, URLs, snippets, and dates from one POST request.
 - [SearXNG](https://github.com/searxng/searxng) 🆓 ★ 40.9k - Self-hosted metasearch engine; its search API returns JSON with `format=json` once enabled.
+- [SerpApi](https://serpapi.com) 💲 🔌 - Returns results from Google, Bing, YouTube, and other search engines as structured JSON.
 - [Tavily](https://tavily.com) 💲 🔌 - Search API designed for agents and RAG.
 
 ## Web Fetch & Extraction
@@ -415,8 +418,10 @@ _Run SQL over files and API results without a database server._
 
 ## Storage & Transfer
 
-_Move files between local disks and cloud storage._
+_Move, back up, and version files across local disks and cloud storage._
 
+- [DVC](https://github.com/treeverse/dvc) 🆓 - Versions large files and datasets alongside Git and syncs them with S3, Azure, Google Cloud, or SSH; `dvc data status --json` reports changes.
+- [Git LFS](https://github.com/git-lfs/git-lfs) 🆓 - Keeps large files outside Git history and fetches them on demand; `git lfs ls-files --json` lists what is tracked and downloaded.
 - [Kopia](https://github.com/kopia/kopia) 🆓 ★ 15.2k - Encrypted, deduplicated snapshots to local or cloud storage; `--json` on list commands.
 - [rclone](https://github.com/rclone/rclone) 🆓 ★ 62k - Syncs files with dozens of cloud storage providers; `rclone lsjson` lists objects as JSON.
 - [restic](https://github.com/restic/restic) 🆓 ★ 38.2k - Encrypted, deduplicated backups to local or cloud storage, with `--json` output.
@@ -540,8 +545,11 @@ _Query logs and metrics, and emit telemetry, from scripts._
 _Report results back to humans when the job is done._
 
 - [Apprise](https://github.com/caronc/apprise) 🆓 ★ 18.3k - One CLI and API for notifications to Slack, Discord, email, SMS, and many more services.
+- [Gotify](https://github.com/gotify/server) 🆓 - Self-hosted push notification server; send with an HTTP POST and an app token, and get JSON responses and errors.
 - [Himalaya](https://github.com/pimalaya/himalaya) 🆓 ★ 7.9k - Reads, searches, and sends email over IMAP and SMTP, with JSON output for scripts.
 - [ntfy](https://github.com/binwiederhier/ntfy) 🆓 💲 ★ 36.4k - Push notifications to phone or desktop with a plain HTTP POST; self-hostable.
+- [Resend CLI](https://github.com/resend/resend-cli) 🆓 💲 🔌 - Sends and manages email through Resend; prints JSON when piped and authenticates with `RESEND_API_KEY`.
+- [Twilio CLI](https://github.com/twilio/twilio-cli) 🆓 💲 - Sends SMS and calls other Twilio APIs; `-o json` output and API key auth from environment variables.
 
 ## MCP Servers
 
