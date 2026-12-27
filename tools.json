@@ -31,7 +31,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 40700
+      "stars": 40900
     },
     {
       "name": "Tavily",
@@ -53,7 +53,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 89200
+      "stars": 89500
     },
     {
       "name": "Crawlee",
@@ -64,7 +64,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 26800
+      "stars": 26900
     },
     {
       "name": "curl",
@@ -86,7 +86,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": true,
-      "stars": 222000
+      "stars": 224000
     },
     {
       "name": "httpx",
@@ -108,7 +108,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 12300
+      "stars": 12400
     },
     {
       "name": "Katana",
@@ -185,7 +185,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 43600
+      "stars": 43900
     },
     {
       "name": "Moli",
@@ -196,7 +196,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 25300
+      "stars": 25600
     },
     {
       "name": "agent-browser",
@@ -207,7 +207,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 56600
+      "stars": 56900
     },
     {
       "name": "Browser Use",
@@ -251,7 +251,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": true,
-      "stars": 103000
+      "stars": 104000
     },
     {
       "name": "Playwright CLI",
@@ -262,7 +262,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 16100
+      "stars": 16200
     },
     {
       "name": "Puppeteer",
@@ -317,7 +317,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": true,
-      "stars": 23700
+      "stars": 23800
     },
     {
       "name": "Stagehand",
@@ -339,7 +339,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 8100
+      "stars": 8200
     },
     {
       "name": "Apache Tika",
@@ -361,7 +361,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 72200
+      "stars": 72500
     },
     {
       "name": "Marker",
@@ -372,7 +372,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 41300
+      "stars": 41400
     },
     {
       "name": "MarkItDown",
@@ -383,7 +383,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": true,
-      "stars": 203000
+      "stars": 205000
     },
     {
       "name": "MinerU",
@@ -394,7 +394,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 85500
+      "stars": 86300
     },
     {
       "name": "OCRmyPDF",
@@ -427,7 +427,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 47300
+      "stars": 47400
     },
     {
       "name": "pdfplumber",
@@ -449,7 +449,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 78000
+      "stars": 78100
     },
     {
       "name": "Unstructured",
@@ -482,7 +482,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 27700
+      "stars": 27800
     },
     {
       "name": "FFmpeg",
@@ -493,7 +493,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 70000
+      "stars": 70600
     },
     {
       "name": "ImageMagick",
@@ -504,7 +504,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 18100
+      "stars": 18200
     },
     {
       "name": "Piper",
@@ -515,7 +515,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 6700
+      "stars": 6800
     },
     {
       "name": "whisper.cpp",
@@ -526,7 +526,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 56300
+      "stars": 56500
     },
     {
       "name": "yt-dlp",
@@ -537,7 +537,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 217000
+      "stars": 219000
     },
     {
       "name": "D2",
@@ -559,7 +559,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 13800
+      "stars": 13900
     },
     {
       "name": "LibreOffice",
@@ -614,7 +614,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 58000
+      "stars": 58100
     },
     {
       "name": "VHS",
@@ -625,7 +625,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 21600
+      "stars": 21700
     },
     {
       "name": "WeasyPrint",
@@ -669,7 +669,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 45500
+      "stars": 45600
     },
     {
       "name": "htmlq",
@@ -724,7 +724,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 71200
+      "stars": 71300
     },
     {
       "name": "sd",
@@ -735,7 +735,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 7500
+      "stars": 7600
     },
     {
       "name": "yq",
@@ -757,7 +757,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 51600
+      "stars": 51800
     },
     {
       "name": "Datasette",
@@ -768,7 +768,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 11800
+      "stars": 11900
     },
     {
       "name": "Dolt",
@@ -790,7 +790,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 44200
+      "stars": 44500
     },
     {
       "name": "SQLite",
@@ -845,7 +845,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 15100
+      "stars": 15200
     },
     {
       "name": "rclone",
@@ -856,7 +856,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 61800
+      "stars": 62000
     },
     {
       "name": "restic",
@@ -867,7 +867,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 38000
+      "stars": 38200
     },
     {
       "name": "age",
@@ -878,7 +878,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 25000
+      "stars": 25100
     },
     {
       "name": "Bitwarden CLI",
@@ -900,7 +900,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 411
+      "stars": 412
     },
     {
       "name": "dotenvx",
@@ -922,7 +922,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 34300
+      "stars": 34500
     },
     {
       "name": "OpenBao",
@@ -933,7 +933,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 9700
+      "stars": 9900
     },
     {
       "name": "SOPS",
@@ -944,7 +944,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 24100
+      "stars": 24200
     },
     {
       "name": "Agent Sandbox",
@@ -988,7 +988,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 15300
+      "stars": 15400
     },
     {
       "name": "Judge0",
@@ -1010,7 +1010,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 9500
+      "stars": 9600
     },
     {
       "name": "Modal",
@@ -1021,7 +1021,7 @@
       "open_source": false,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 545
+      "stars": 547
     },
     {
       "name": "OpenSandbox",
@@ -1032,7 +1032,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 18500
+      "stars": 18600
     },
     {
       "name": "Pyodide",
@@ -1054,7 +1054,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 7600
+      "stars": 8600
     },
     {
       "name": "Vercel Sandbox",
@@ -1076,7 +1076,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 10000
+      "stars": 10100
     },
     {
       "name": "Deno",
@@ -1098,7 +1098,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 38600
+      "stars": 38700
     },
     {
       "name": "gVisor",
@@ -1153,7 +1153,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 19000
+      "stars": 19100
     },
     {
       "name": "act",
@@ -1175,7 +1175,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 16700
+      "stars": 16900
     },
     {
       "name": "gh",
@@ -1186,7 +1186,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": true,
-      "stars": 47700
+      "stars": 47800
     },
     {
       "name": "glab",
@@ -1208,7 +1208,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 29500
+      "stars": 29600
     },
     {
       "name": "just",
@@ -1230,7 +1230,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 37200
+      "stars": 37400
     },
     {
       "name": "pre-commit",
@@ -1263,7 +1263,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 93600
+      "stars": 93900
     },
     {
       "name": "gitingest",
@@ -1285,7 +1285,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": true,
-      "stars": 30000
+      "stars": 30200
     },
     {
       "name": "scc",
@@ -1307,7 +1307,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 27800
+      "stars": 27900
     },
     {
       "name": "Universal Ctags",
@@ -1340,7 +1340,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 32000
+      "stars": 32200
     },
     {
       "name": "Ruff",
@@ -1351,7 +1351,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 52100
+      "stars": 52200
     },
     {
       "name": "Semgrep",
@@ -1362,7 +1362,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 18400
+      "stars": 18500
     },
     {
       "name": "ShellCheck",
@@ -1373,7 +1373,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 40500
+      "stars": 40600
     },
     {
       "name": "Trivy",
@@ -1384,7 +1384,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 41200
+      "stars": 41400
     },
     {
       "name": "Hurl",
@@ -1549,7 +1549,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 26000
+      "stars": 26100
     },
     {
       "name": "Wrangler",
@@ -1582,7 +1582,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 29600
+      "stars": 29700
     },
     {
       "name": "otel-cli",
@@ -1626,7 +1626,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 23100
+      "stars": 23200
     },
     {
       "name": "Apprise",
@@ -1637,7 +1637,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 18200
+      "stars": 18300
     },
     {
       "name": "Himalaya",
@@ -1659,7 +1659,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 36200
+      "stars": 36400
     },
     {
       "name": "AWS MCP Servers",
@@ -1670,7 +1670,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 10000
+      "stars": 10100
     },
     {
       "name": "Chrome DevTools MCP",
@@ -1681,7 +1681,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 64000
+      "stars": 64800
     },
     {
       "name": "Cloudflare MCP Servers",
@@ -1703,7 +1703,7 @@
       "open_source": true,
       "paid": true,
       "has_mcp_server": false,
-      "stars": 66800
+      "stars": 67000
     },
     {
       "name": "GitHub MCP Server",
@@ -1714,7 +1714,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 35400
+      "stars": 35600
     },
     {
       "name": "Grafana MCP",
@@ -1736,7 +1736,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 11500
+      "stars": 11600
     },
     {
       "name": "MCP Reference Servers",
@@ -1747,7 +1747,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 93000
+      "stars": 93200
     },
     {
       "name": "mcporter",
@@ -1769,7 +1769,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 41300
+      "stars": 41500
     },
     {
       "name": "Serena",
@@ -1780,7 +1780,7 @@
       "open_source": true,
       "paid": false,
       "has_mcp_server": false,
-      "stars": 32400
+      "stars": 32600
     },
     {
       "name": "Supabase MCP",
