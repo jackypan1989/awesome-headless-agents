@@ -311,10 +311,10 @@ _Turn a URL into clean Markdown or structured data without driving a browser._
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) 🆓 ★ 89.5k - LLM-friendly crawler that outputs clean Markdown.
 - [Crawlee](https://github.com/apify/crawlee) 🆓 ★ 26.9k - Crawling and scraping library for Node.js and Python that stores results as JSON datasets.
 - [curl](https://github.com/curl/curl) 🆓 ★ 43.9k - Transfers data over HTTP and dozens of other protocols; `--fail` exits non-zero on HTTP errors and `-w '%{json}'` reports transfer details.
-- [Firecrawl](https://github.com/firecrawl/firecrawl) 🆓 💲 🔌 ★ 224k - Turns websites into LLM-ready Markdown or structured data.
+- [Firecrawl](https://github.com/firecrawl/firecrawl) 🆓 💲 🔌 ★ 225k - Turns websites into LLM-ready Markdown or structured data.
 - [httpx](https://github.com/projectdiscovery/httpx) 🆓 ★ 10.8k - HTTP toolkit that probes URLs at scale; `-json` writes JSON Lines.
 - [Jina Reader](https://github.com/jina-ai/reader) 🆓 💲 ★ 12.4k - Prefix any URL to get LLM-friendly content.
-- [Katana](https://github.com/projectdiscovery/katana) 🆓 ★ 18k - Fast crawling and spidering framework with JSON output.
+- [Katana](https://github.com/projectdiscovery/katana) 🆓 ★ 18.1k - Fast crawling and spidering framework with JSON output.
 - [monolith](https://github.com/Y2Z/monolith) 🆓 ★ 15.7k - Saves a complete web page, with CSS, images, and scripts embedded, as a single HTML file.
 - [Scrapy](https://github.com/scrapy/scrapy) 🆓 ★ 66k - Python crawling framework; `scrapy crawl <spider> -O items.json` writes scraped items as JSON.
 - [Trafilatura](https://github.com/adbar/trafilatura) 🆓 ★ 7.4k - Main-text extraction from web pages; CLI and Python.
@@ -333,7 +333,7 @@ _Browser engines that run with no display._
 _Drive a browser when fetching isn't enough: logins, JavaScript-heavy pages, multi-step flows._
 
 - [agent-browser](https://github.com/vercel-labs/agent-browser) 🆓 ★ 56.9k - Browser automation CLI built for AI agents.
-- [Browser Use](https://github.com/browser-use/browser-use) 🆓 ★ 124k - Makes websites accessible to AI agents.
+- [Browser Use](https://github.com/browser-use/browser-use) 🆓 ★ 125k - Makes websites accessible to AI agents.
 - [Browserbase](https://www.browserbase.com) 💲 - Hosted headless browser infrastructure.
 - [chromedp](https://github.com/chromedp/chromedp) 🆓 ★ 13.4k - Go library that drives Chrome over the DevTools Protocol, headless by default.
 - [Playwright](https://github.com/microsoft/playwright) 🆓 🔌 ★ 104k - Cross-browser automation; the de facto foundation for most agent browser layers.
@@ -354,7 +354,7 @@ _Turn PDFs, Office files, and other formats into text an LLM can read._
 - [Docling](https://github.com/docling-project/docling) 🆓 ★ 72.5k - Document parsing with layout and table understanding.
 - [Marker](https://github.com/datalab-to/marker) 🆓 ★ 41.4k - Converts PDFs and documents to Markdown, HTML, or JSON via `--output_format`.
 - [MarkItDown](https://github.com/microsoft/markitdown) 🆓 🔌 ★ 205k - Converts Office files, PDFs, and more to Markdown for LLMs.
-- [MinerU](https://github.com/opendatalab/MinerU) 🆓 ★ 86.3k - Parses PDFs into LLM-ready Markdown; `mineru parse --json` for structured output.
+- [MinerU](https://github.com/opendatalab/MinerU) 🆓 ★ 87.4k - Parses PDFs into LLM-ready Markdown; `mineru parse --json` for structured output.
 - [OCRmyPDF](https://github.com/ocrmypdf/OCRmyPDF) 🆓 ★ 35.6k - Adds a searchable OCR text layer to scanned PDFs; `--sidecar` writes the recognized text to a file.
 - [olmOCR](https://github.com/allenai/olmocr) 🆓 ★ 19.9k - Converts PDFs and images to clean Markdown with a vision language model, keeping reading order, tables, and equations.
 - [Pandoc](https://github.com/jgm/pandoc) 🆓 ★ 47.4k - Universal document converter.
@@ -367,8 +367,8 @@ _Turn PDFs, Office files, and other formats into text an LLM can read._
 _Download, inspect, and transcribe audio and video._
 
 - [ExifTool](https://github.com/exiftool/exiftool) 🆓 ★ 5.5k - Reads and writes metadata in images, audio, video, and PDFs; `-json` prints it as JSON.
-- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) 🆓 ★ 27.8k - Whisper on CTranslate2, several times faster on CPU and GPU, with word-level timestamps.
-- [FFmpeg](https://github.com/FFmpeg/FFmpeg) 🆓 ★ 70.6k - Converts and processes audio and video; `ffprobe -of json` reports stream metadata.
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) 🆓 ★ 27.9k - Whisper on CTranslate2, several times faster on CPU and GPU, with word-level timestamps.
+- [FFmpeg](https://github.com/FFmpeg/FFmpeg) 🆓 ★ 70.8k - Converts and processes audio and video; `ffprobe -of json` reports stream metadata.
 - [ImageMagick](https://github.com/ImageMagick/ImageMagick) 🆓 ★ 18.2k - Converts, resizes, and composites images in 200+ formats; `magick identify` and the `json:` format report image details.
 - [Piper](https://github.com/OHF-Voice/piper1-gpl) 🆓 ★ 6.8k - Fast local neural text-to-speech that turns text arguments or stdin into WAV files.
 - [whisper.cpp](https://github.com/ggml-org/whisper.cpp) 🆓 ★ 56.5k - Local speech-to-text in C/C++; `--output-json` writes timestamped transcripts.
@@ -380,7 +380,7 @@ _Turn text an agent writes into PDFs, diagrams, slides, and recordings._
 
 - [D2](https://github.com/d2lang/d2) 🆓 ★ 26.3k - Declarative diagram language with automatic layout; renders SVG, PNG, or PDF and reads from stdin.
 - [Gotenberg](https://github.com/gotenberg/gotenberg) 🆓 ★ 13.9k - Docker-based API that converts HTML, Markdown, and Office files to PDF with Chromium and LibreOffice.
-- [LibreOffice](https://github.com/LibreOffice/core) 🆓 ★ 4.8k - Office suite whose `soffice --headless --convert-to` turns DOCX, XLSX, and PPTX into PDF and other formats.
+- [LibreOffice](https://github.com/LibreOffice/core) 🆓 ★ 4.9k - Office suite whose `soffice --headless --convert-to` turns DOCX, XLSX, and PPTX into PDF and other formats.
 - [Marp CLI](https://github.com/marp-team/marp-cli) 🆓 ★ 4k - Converts Markdown into slide decks as HTML, PDF, or PPTX.
 - [Mermaid CLI](https://github.com/mermaid-js/mermaid-cli) 🆓 ★ 5.2k - Renders Mermaid diagrams from `.mmd` or Markdown files to SVG, PNG, or PDF in headless Chromium.
 - [Quarto](https://github.com/quarto-dev/quarto-cli) 🆓 ★ 6.3k - Renders Markdown with executable Python, R, or Julia into HTML, PDF, Word, and slide reports.
@@ -400,7 +400,7 @@ _Filter, reshape, and search tool output inside a pipeline._
 - [jq](https://github.com/jqlang/jq) 🆓 ★ 36.6k - Command-line JSON processor.
 - [Miller](https://github.com/johnkerl/miller) 🆓 ★ 10.1k - Like awk/sed for CSV, TSV, and JSON.
 - [ripgrep](https://github.com/BurntSushi/ripgrep) 🆓 ★ 71.3k - Fast recursive search with `--json` output.
-- [sd](https://github.com/chmln/sd) 🆓 ★ 7.6k - Find and replace with familiar regex syntax, as a predictable `sed` alternative for scripted edits.
+- [sd](https://github.com/chmln/sd) 🆓 ★ 7.5k - Find and replace with familiar regex syntax, as a predictable `sed` alternative for scripted edits.
 - [yq](https://github.com/mikefarah/yq) 🆓 ★ 16.5k - Like jq, but for YAML, XML, and TOML.
 
 ## Data & Query
@@ -413,18 +413,18 @@ _Run SQL over files and API results without a database server._
 - [DuckDB](https://github.com/duckdb/duckdb) 🆓 ★ 44.5k - In-process SQL over CSV, Parquet, and JSON; `-json` output mode.
 - [SQLite](https://sqlite.org) 🆓 - Embedded SQL database; `sqlite3 -json` returns structured query results.
 - [sqlite-utils](https://github.com/simonw/sqlite-utils) 🆓 ★ 2.3k - Loads JSON and CSV into SQLite and runs queries that return JSON by default.
-- [Steampipe](https://github.com/turbot/steampipe) 🆓 ★ 8k - Queries cloud and SaaS APIs with SQL; `--output json` for results.
+- [Steampipe](https://github.com/turbot/steampipe) 🆓 ★ 8.1k - Queries cloud and SaaS APIs with SQL; `--output json` for results.
 - [usql](https://github.com/xo/usql) 🆓 ★ 10.2k - One CLI for PostgreSQL, MySQL, SQLite, SQL Server, and many other databases, with JSON and CSV output.
 
 ## Storage & Transfer
 
 _Move, back up, and version files across local disks and cloud storage._
 
-- [DVC](https://github.com/treeverse/dvc) 🆓 - Versions large files and datasets alongside Git and syncs them with S3, Azure, Google Cloud, or SSH; `dvc data status --json` reports changes.
-- [Git LFS](https://github.com/git-lfs/git-lfs) 🆓 - Keeps large files outside Git history and fetches them on demand; `git lfs ls-files --json` lists what is tracked and downloaded.
+- [DVC](https://github.com/treeverse/dvc) 🆓 ★ 16.1k - Versions large files and datasets alongside Git and syncs them with S3, Azure, Google Cloud, or SSH; `dvc data status --json` reports changes.
+- [Git LFS](https://github.com/git-lfs/git-lfs) 🆓 ★ 14.7k - Keeps large files outside Git history and fetches them on demand; `git lfs ls-files --json` lists what is tracked and downloaded.
 - [Kopia](https://github.com/kopia/kopia) 🆓 ★ 15.2k - Encrypted, deduplicated snapshots to local or cloud storage; `--json` on list commands.
 - [rclone](https://github.com/rclone/rclone) 🆓 ★ 62k - Syncs files with dozens of cloud storage providers; `rclone lsjson` lists objects as JSON.
-- [restic](https://github.com/restic/restic) 🆓 ★ 38.2k - Encrypted, deduplicated backups to local or cloud storage, with `--json` output.
+- [restic](https://github.com/restic/restic) 🆓 ★ 38.3k - Encrypted, deduplicated backups to local or cloud storage, with `--json` output.
 
 ## Secrets & Auth
 
@@ -432,7 +432,7 @@ _Hand credentials to agents without a browser login._
 
 - [age](https://github.com/FiloSottile/age) 🆓 ★ 25.1k - Simple file encryption with small explicit keys, designed for scripting.
 - [Bitwarden CLI](https://github.com/bitwarden/clients) 🆓 💲 ★ 14.5k - Password manager CLI (`bw`) with JSON output and a `BW_SESSION` token for unattended use.
-- [Doppler CLI](https://github.com/DopplerHQ/cli) 🆓 💲 ★ 412 - Secrets manager CLI; `doppler run -- <cmd>` injects secrets as env vars, authenticated by a service token.
+- [Doppler CLI](https://github.com/DopplerHQ/cli) 🆓 💲 ★ 413 - Secrets manager CLI; `doppler run -- <cmd>` injects secrets as env vars, authenticated by a service token.
 - [dotenvx](https://github.com/dotenvx/dotenvx) 🆓 ★ 5.9k - Encrypted `.env` files; `dotenvx run -- <cmd>` decrypts and injects values with a private key from the environment.
 - [Infisical](https://github.com/Infisical/infisical) 🆓 💲 ★ 34.5k - Secrets manager; `infisical export --format=json` or `infisical run` injects secrets into a process.
 - [OpenBao](https://github.com/openbao/openbao) 🆓 ★ 9.9k - Open-source fork of HashiCorp Vault for secrets management, with `-format=json` output.
@@ -448,8 +448,8 @@ _Run agent-generated code where it can't damage the host._
 - [E2B](https://github.com/e2b-dev/E2B) 🆓 💲 ★ 15.4k - Secure cloud sandboxes for running AI-generated code.
 - [Judge0](https://github.com/judge0/judge0) 🆓 💲 ★ 4.5k - Self-hostable code execution API for 60+ languages with JSON requests and results.
 - [microsandbox](https://github.com/superradcompany/microsandbox) 🆓 ★ 9.6k - Local-first microVM runtime for running untrusted code.
-- [Modal](https://github.com/modal-labs/modal-client) 💲 ★ 547 - Programmatic containers with optional GPUs via Modal Sandboxes.
-- [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) 🆓 ★ 18.6k - Self-hosted sandbox runtime for AI agents.
+- [Modal](https://github.com/modal-labs/modal-client) 💲 ★ 546 - Programmatic containers with optional GPUs via Modal Sandboxes.
+- [OpenSandbox](https://github.com/opensandbox-group/OpenSandbox) 🆓 ★ 18.7k - Self-hosted sandbox runtime for AI agents.
 - [Pyodide](https://github.com/pyodide/pyodide) 🆓 ★ 15k - CPython in WebAssembly, for running Python inside Node.js or a browser without host access.
 - [sandbox-runtime](https://github.com/anthropics/sandbox-runtime) 🆓 ★ 8.6k - OS-level filesystem and network restrictions for any process, no container required.
 - [Vercel Sandbox](https://github.com/vercel/sandbox) 💲 ★ 250 - Ephemeral Firecracker microVMs for untrusted code, with SDK and CLI.
@@ -460,10 +460,10 @@ _Lower-level isolation that sandboxes like the ones above are built on._
 
 - [bubblewrap](https://github.com/containers/bubblewrap) 🆓 ★ 10.1k - Unprivileged Linux sandboxing tool used by Flatpak.
 - [Deno](https://github.com/denoland/deno) 🆓 ★ 109k - JavaScript and TypeScript runtime that denies file, network, and env access unless granted with `--allow-*` flags.
-- [Firecracker](https://github.com/firecracker-microvm/firecracker) 🆓 ★ 38.7k - Lightweight microVM monitor behind AWS Lambda and several agent sandboxes.
+- [Firecracker](https://github.com/firecracker-microvm/firecracker) 🆓 ★ 38.8k - Lightweight microVM monitor behind AWS Lambda and several agent sandboxes.
 - [gVisor](https://github.com/gvisor/gvisor) 🆓 ★ 20.4k - User-space application kernel that isolates containers from the host.
 - [Kata Containers](https://github.com/kata-containers/kata-containers) 🆓 ★ 9.4k - OCI containers that each run in a lightweight VM with its own kernel.
-- [nsjail](https://github.com/google/nsjail) 🆓 ★ 4.2k - Process isolation with Linux namespaces, cgroups, rlimits, and seccomp-bpf filters.
+- [nsjail](https://github.com/google/nsjail) 🆓 ★ 4.3k - Process isolation with Linux namespaces, cgroups, rlimits, and seccomp-bpf filters.
 - [Podman](https://github.com/podman-container-tools/podman) 🆓 ★ 33.6k - Daemonless, rootless OCI containers; `--format json` on inspect and list commands.
 - [Wasmtime](https://github.com/bytecodealliance/wasmtime) 🆓 ★ 19.1k - WebAssembly runtime whose WASI modules only see the directories and sockets you grant.
 
@@ -473,14 +473,14 @@ _Operate repositories, CI, and project tasks from the command line._
 
 - [act](https://github.com/nektos/act) 🆓 ★ 73k - Runs GitHub Actions workflows locally in containers, with `--json` log output.
 - [Dagger](https://github.com/dagger/dagger) 🆓 💲 ★ 16.9k - Runs build and test pipelines as code in containers, the same way locally and in CI.
-- [gh](https://github.com/cli/cli) 🆓 🔌 ★ 47.8k - GitHub CLI with `--json` and `--jq` on most commands.
+- [gh](https://github.com/cli/cli) 🆓 🔌 ★ 47.9k - GitHub CLI with `--json` and `--jq` on most commands.
 - [glab](https://gitlab.com/gitlab-org/cli) 🆓 ★ 1.2k - GitLab CLI with JSON output.
 - [hyperfine](https://github.com/sharkdp/hyperfine) 🆓 ★ 29.6k - Command-line benchmarking with warmups and statistics; `--export-json` saves results.
 - [just](https://github.com/casey/just) 🆓 ★ 37.2k - Command runner; `just --list` lets agents discover project tasks.
-- [mise](https://github.com/jdx/mise) 🆓 ★ 37.4k - Pins tool versions, env vars, and tasks per project; `mise ls --json` lists installed tools.
+- [mise](https://github.com/jdx/mise) 🆓 ★ 37.5k - Pins tool versions, env vars, and tasks per project; `mise ls --json` lists installed tools.
 - [pre-commit](https://github.com/pre-commit/pre-commit) 🆓 ★ 15.7k - Runs a repo's configured hooks; `pre-commit run --all-files` checks everything in one command.
 - [Task](https://github.com/go-task/task) 🆓 ★ 16.5k - YAML-based task runner; `task --list --json` lets agents discover tasks.
-- [uv](https://github.com/astral-sh/uv) 🆓 ★ 93.9k - Fast Python package manager; `uvx` runs any Python CLI in a throwaway environment.
+- [uv](https://github.com/astral-sh/uv) 🆓 ★ 94k - Fast Python package manager; `uvx` runs any Python CLI in a throwaway environment.
 
 ## Codebase Context
 
@@ -498,8 +498,8 @@ _Linters and scanners that report findings as JSON with non-zero exits._
 
 - [actionlint](https://github.com/rhysd/actionlint) 🆓 ★ 4.5k - Checks GitHub Actions workflow files; `-format '{{json .}}'` prints findings as JSON.
 - [Gitleaks](https://github.com/gitleaks/gitleaks) 🆓 ★ 32.2k - Finds hard-coded secrets in Git history and files; `--report-format json`.
-- [Ruff](https://github.com/astral-sh/ruff) 🆓 ★ 52.2k - Fast Python linter and formatter; `--output-format json` and `--fix`.
-- [Semgrep](https://github.com/semgrep/semgrep) 🆓 💲 ★ 18.5k - Pattern-based static analysis for many languages; `--json` output.
+- [Ruff](https://github.com/astral-sh/ruff) 🆓 ★ 52.3k - Fast Python linter and formatter; `--output-format json` and `--fix`.
+- [Semgrep](https://github.com/semgrep/semgrep) 🆓 💲 ★ 18.6k - Pattern-based static analysis for many languages; `--json` output.
 - [ShellCheck](https://github.com/koalaman/shellcheck) 🆓 ★ 40.6k - Static analysis for shell scripts; `-f json1` for machine output.
 - [Trivy](https://github.com/aquasecurity/trivy) 🆓 ★ 41.4k - Scans images, filesystems, repos, and IaC for vulnerabilities, misconfigurations, and secrets; `-f json`.
 
@@ -525,9 +525,9 @@ _Provision and inspect infrastructure with machine-readable plans and state._
 - [flyctl](https://github.com/superfly/flyctl) 🆓 ★ 1.7k - Deploys and manages Fly.io apps; `--json` output and `FLY_API_TOKEN` auth.
 - [Helm](https://github.com/helm/helm) 🆓 ★ 30.8k - Kubernetes package manager; `helm list -o json` and `helm template` render manifests without a cluster.
 - [kubectl](https://github.com/kubernetes/kubectl) 🆓 ★ 3.4k - Kubernetes CLI; `-o json` returns full resource objects.
-- [OpenTofu](https://github.com/opentofu/opentofu) 🆓 ★ 31.3k - Open-source Terraform fork; `tofu plan -json` and `tofu show -json` for machine-readable plans.
+- [OpenTofu](https://github.com/opentofu/opentofu) 🆓 ★ 31.4k - Open-source Terraform fork; `tofu plan -json` and `tofu show -json` for machine-readable plans.
 - [Pulumi](https://github.com/pulumi/pulumi) 🆓 💲 ★ 26.1k - Infrastructure as code in general-purpose languages; `pulumi preview --json` shows planned changes.
-- [Wrangler](https://github.com/cloudflare/workers-sdk) 🆓 ★ 4.8k - Cloudflare Workers CLI for deploys, D1, KV, and R2, authenticated by `CLOUDFLARE_API_TOKEN`.
+- [Wrangler](https://github.com/cloudflare/workers-sdk) 🆓 ★ 4.9k - Cloudflare Workers CLI for deploys, D1, KV, and R2, authenticated by `CLOUDFLARE_API_TOKEN`.
 
 ## Logs & Observability
 
@@ -545,32 +545,32 @@ _Query logs and metrics, and emit telemetry, from scripts._
 _Report results back to humans when the job is done._
 
 - [Apprise](https://github.com/caronc/apprise) 🆓 ★ 18.3k - One CLI and API for notifications to Slack, Discord, email, SMS, and many more services.
-- [Gotify](https://github.com/gotify/server) 🆓 - Self-hosted push notification server; send with an HTTP POST and an app token, and get JSON responses and errors.
+- [Gotify](https://github.com/gotify/server) 🆓 ★ 16.6k - Self-hosted push notification server; send with an HTTP POST and an app token, and get JSON responses and errors.
 - [Himalaya](https://github.com/pimalaya/himalaya) 🆓 ★ 7.9k - Reads, searches, and sends email over IMAP and SMTP, with JSON output for scripts.
 - [ntfy](https://github.com/binwiederhier/ntfy) 🆓 💲 ★ 36.4k - Push notifications to phone or desktop with a plain HTTP POST; self-hostable.
-- [Resend CLI](https://github.com/resend/resend-cli) 🆓 💲 🔌 - Sends and manages email through Resend; prints JSON when piped and authenticates with `RESEND_API_KEY`.
-- [Twilio CLI](https://github.com/twilio/twilio-cli) 🆓 💲 - Sends SMS and calls other Twilio APIs; `-o json` output and API key auth from environment variables.
+- [Resend CLI](https://github.com/resend/resend-cli) 🆓 💲 🔌 ★ 421 - Sends and manages email through Resend; prints JSON when piped and authenticates with `RESEND_API_KEY`.
+- [Twilio CLI](https://github.com/twilio/twilio-cli) 🆓 💲 ★ 195 - Sends SMS and calls other Twilio APIs; `-o json` output and API key auth from environment variables.
 
 ## MCP Servers
 
 _Standalone servers that expose a tool over the Model Context Protocol. Tools that ship their own MCP server are also tagged 🔌 above._
 
 - [AWS MCP Servers](https://github.com/awslabs/mcp) 🆓 ★ 10.1k - Official MCP servers for AWS documentation, APIs, and individual services.
-- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) 🆓 ★ 64.8k - Chrome DevTools for agents: debugging, performance traces, and automation, with a `--headless` option.
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) 🆓 ★ 64.9k - Chrome DevTools for agents: debugging, performance traces, and automation, with a `--headless` option.
 - [Cloudflare MCP Servers](https://github.com/cloudflare/mcp-server-cloudflare) 🆓 ★ 4.6k - Official MCP servers for Workers, DNS, observability, and other Cloudflare products.
 - [Context7](https://github.com/upstash/context7) 🆓 💲 ★ 67k - Up-to-date, version-specific library documentation for LLMs.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) 🆓 ★ 35.6k - Official GitHub MCP server.
 - [Grafana MCP](https://github.com/grafana/mcp-grafana) 🆓 ★ 3.8k - Queries Grafana dashboards, Prometheus, Loki, alerts, and incidents.
 - [MCP Inspector](https://github.com/modelcontextprotocol/inspector) 🆓 ★ 11.6k - Tests MCP servers; `--cli` mode lists and calls tools from scripts.
-- [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) 🆓 ★ 93.2k - Official reference servers for filesystem, Git, fetch, memory, and more.
+- [MCP Reference Servers](https://github.com/modelcontextprotocol/servers) 🆓 ★ 93.3k - Official reference servers for filesystem, Git, fetch, memory, and more.
 - [mcporter](https://github.com/openclaw/mcporter) 🆓 ★ 5.2k - Calls MCP servers from the command line or TypeScript, and packages a server as a standalone CLI.
-- [Playwright MCP](https://github.com/microsoft/playwright-mcp) 🆓 ★ 41.5k - Browser automation via accessibility snapshots.
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp) 🆓 ★ 41.6k - Browser automation via accessibility snapshots.
 - [Serena](https://github.com/oraios/serena) 🆓 ★ 32.6k - Semantic code search and symbol-level editing backed by language servers.
 - [Supabase MCP](https://github.com/supabase/mcp) 🆓 ★ 3.1k - Manages Supabase projects, runs SQL, and reads logs through MCP.
 
 ## Related Lists
 
-- [awesome-agent-native-services](https://github.com/haoruilee/awesome-agent-native-services) ★ 539 - Services designed for agents from the ground up.
+- [awesome-agent-native-services](https://github.com/haoruilee/awesome-agent-native-services) ★ 540 - Services designed for agents from the ground up.
 - [awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) ★ 31.5k - Directory of AI agents.
 - [awesome-cli-coding-agents](https://github.com/bradAGI/awesome-cli-coding-agents) ★ 1.6k - Terminal-native coding agents.
 
